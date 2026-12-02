@@ -24,7 +24,6 @@ def save_instruction_model(model, path):
     # Use torch.save with model.state_dict().
     torch.save(model.state_dict(), path)
 
-    raise NotImplementedError("Implement save_instruction_model.")
 
 
 def load_instruction_model(model, path, device):

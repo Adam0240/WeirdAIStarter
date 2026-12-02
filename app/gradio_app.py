@@ -449,6 +449,7 @@ def generate_completion(
     temperature: float,
     top_k: int,
     top_p: float,
+    target_line_count: int | None = None,
 ) -> str:
     """Generate a completion using the loaded plain PyTorch model."""
 
@@ -486,6 +487,16 @@ def generate_completion(
                 top_p=float(top_p),
             )
             generated = torch.cat((generated, next_token), dim=1)
+            if target_line_count is not None:
+                text = decode_tokens(RUNTIME.tokenizer, generated[0, prompt_length:])
+                # The final segment may still be an unfinished lyric line.
+                lines = text.split("\n")
+                completed = 0
+                for index, line in enumerate(lines[:-1]):
+                    if line.strip():
+                        completed += 1
+                        if completed == target_line_count:
+                            return "\n".join(lines[:index + 1]).strip()
 
     completion_ids = generated[0, prompt_length:]
     return decode_tokens(RUNTIME.tokenizer, completion_ids).strip()
@@ -564,6 +575,7 @@ def generate_for_interface(
         for index in range(int(num_candidates)):
             text = generate_completion(
                 prompt,
+                target_line_count=int(line_count),
                 max_new_tokens=int(max_new_tokens),
                 temperature=float(temperature),
                 top_k=int(top_k),
