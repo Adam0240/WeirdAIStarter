@@ -5,19 +5,19 @@
   "training_stage": "Mini-GRPO",
   "base_checkpoint": "models\\lesson-05-pretrained\\checkpoint.pt",
   "instruction_epochs": 30,
-  "instruction_examples": 12,
+  "instruction_examples": 48,
   "grpo_steps": 4,
   "mean_rewards": [
-    0.1394484230420713,
-    0.25841078392934524,
-    0.26427721088435374,
-    0.29257529704338214
+    0.2511714291271416,
+    0.2983431297384786,
+    0.24809523809523812,
+    0.3345494952202269
   ],
   "comparison_prompt": "A programmer debugging at 2:00am.",
   "samples": {
-    "before": "[Chor Man thange Man & Chama]\nI I (Yolan Mand I Candan Man Man Man Mandilillandreandilan thaneanandil Manelay Man Manandicke]\nI Drickemillil t theve & Chance th",
-    "instruction": "My packed my lad  a packed my piche nilllllly ever filled the s pang alled pagleased wed my unppec\nI but and my my nevere criled tonight\nThe chasin llaged up pi",
-    "final": "My packed my lad  a packed my piche nilllllly ever filled the s pang alled pagleased wed my pat\nI pring asss basinighed my paned tonight\nThe chasin llaged up pi"
+    "before": "[Chorus]\nI got the started to the back the stand the start the back the started to the started to the back the started to the back the started to the back the s",
+    "instruction": "My conted the clate\nThe floor\nThe checket it r tray was short\nI pulled one page out of more morning light\nI swork a made a place one darn whise\nThen watched my ",
+    "final": "My conted the clate\nThe floor\nThe checket it r tray was short\nI pulled one page out of more morning light\nI swork a made a place one darn whise\nThen watched my "
   },
-  "training_run": "2026-12-02T14:55:47-05:00"
+  "training_run": "2026-12-02T15:30:42-05:00"
 }

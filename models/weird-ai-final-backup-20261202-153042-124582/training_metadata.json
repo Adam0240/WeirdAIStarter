@@ -1,0 +1,23 @@
+{
+  "model_name": "Weird AI",
+  "developer": "Adam Abbadusky",
+  "course": "Artificial Intelligence Engineering",
+  "training_stage": "Mini-GRPO",
+  "base_checkpoint": "models\\lesson-05-pretrained\\checkpoint.pt",
+  "instruction_epochs": 30,
+  "instruction_examples": 48,
+  "grpo_steps": 4,
+  "mean_rewards": [
+    0.2933100233100233,
+    0.2862430573742456,
+    0.2739718614718615,
+    0.36348869359138936
+  ],
+  "comparison_prompt": "A programmer debugging at 2:00am.",
+  "samples": {
+    "before": "[Chorus]\nI got the start the back the beat the boot the say the back the start the back the back the started to the beat the started to the started to the same ",
+    "instruction": "I checket show\nI tried the kitcheng greent and beside my pape\nI turned one and black before my room\nAnd watched my cat my house it work the bugs all to blamed t",
+    "final": "I checket show\nI tried the kitcheng greent and beside my pape\nI turned to head\nThe beath my patch my brought I chas went the floors for a trim\nMy coffeels blate"
+  },
+  "training_run": "2026-12-02T15:23:27-05:00"
+}

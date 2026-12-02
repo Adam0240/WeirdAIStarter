@@ -1,0 +1,23 @@
+{
+  "model_name": "Weird AI",
+  "developer": "Adam Abbadusky",
+  "course": "Artificial Intelligence Engineering",
+  "training_stage": "Mini-GRPO",
+  "base_checkpoint": "models\\lesson-05-pretrained\\checkpoint.pt",
+  "instruction_epochs": 30,
+  "instruction_examples": 48,
+  "grpo_steps": 4,
+  "mean_rewards": [
+    0.21833031309775497,
+    0.20407066804998936,
+    0.19221177944862156,
+    0.14512746580954183
+  ],
+  "comparison_prompt": "A programmer debugging at 2:00am.",
+  "samples": {
+    "before": "[Chor Man thange Man & Chama]\nI I (Yolan Mand I Candan Man Man Man Mandilillandreandilan thaneanandil Manelay Man Manandicke]\nI Drickemillil t theve & Chance th",
+    "instruction": "I checket some the dawn\nAnd the flind a swers fight\nI lost begarom\nI cat the way\nI chough\nAt the com daylered at and a littly and was from dawn to fings and te ",
+    "final": "I checket some the dawn\nAnd the flind a swers fight\nI lost begarom\nI cat the way\nI chough\nAt the com daylered at and a littly and was from dawn to fings and te "
+  },
+  "training_run": "2026-12-02T15:15:48-05:00"
+}
