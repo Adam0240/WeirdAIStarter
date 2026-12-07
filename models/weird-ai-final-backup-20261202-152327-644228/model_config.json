@@ -1,7 +1,0 @@
-{
-  "vocab_size": 681,
-  "emb_dim": 128,
-  "context_length": 512,
-  "num_layers": 2,
-  "dropout": 0.1
-}
