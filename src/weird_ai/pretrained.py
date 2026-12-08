@@ -34,7 +34,7 @@ from weird_ai.reasoning import build_reasoning_prompt
 
 # This tiny model is useful for early experiments because it downloads quickly.
 # Instructors may replace this with a different model for demonstrations.
-DEFAULT_MODEL_NAME = "sshleifer/tiny-gpt2"
+DEFAULT_MODEL_NAME = "openai-community/gpt2"
 
 
 def get_device(preferred_device: str | None = None) -> torch.device:
